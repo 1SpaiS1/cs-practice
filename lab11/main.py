@@ -13,7 +13,7 @@ students = [34, 21, 17, 28]
 
 # Задание 1-2
 figure, axis = plt.subplots(figsize=(8, 4))
-axis.plot(days, visitors, marker="", linewidth=2, color="blue")
+axis.plot(days, visitors, marker="o", linewidth=2, color="blue")
 axis.set_title("Посещения библиотеки за неделю")
 axis.set_xlabel("День недели")
 axis.set_ylabel("Посетители, чел.")
